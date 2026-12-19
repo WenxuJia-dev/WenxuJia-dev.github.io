@@ -42,6 +42,7 @@ h1{margin-top:20px;white-space:nowrap;font-size:29px}
 .role-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:16px 0 8px}
 .role-heading span{font-size:13px;color:var(--mute)}
 #experience p{font-size:15px}
+#experience .department{color:var(--mute);font-size:14px;margin:-4px 0 10px;text-wrap:balance}
 article{scroll-margin-top:8px}
 .contact{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:5px;font-size:14px}
 .contact a{gap:10px;min-height:28px;width:fit-content}
