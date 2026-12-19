@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wenxu Jia · Zhejiang University</title>
+  <meta name="description" content="Wenxu Jia, master’s student at Zhejiang University and research intern at Meituan. Research on audiovisual understanding, long-context modeling, and full-duplex dialogue.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script>try {document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'} catch {}</script>
+  <script defer src="main.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zm5 3v5q6 5 12 0v-5m4-2v7"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 14.2A9 9 0 0 1 9.8 3.3a9 9 0 1 0 10.9 10.9Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M5 12 12 5l7 7M12 5v15"/></symbol>
+</svg>
+<header><div class="wrap bar">
+  <a class="logo" href="#top"><img src="assets/mark.svg" width="32" height="32" alt=""><span>Wenxu Jia</span></a>
+  <nav aria-label="Main">
+    <a href="#about" aria-current="location">About</a>
+    <a href="#news">News</a>
+    <a href="#publications">Publications</a>
+    <a href="#preprints">Preprints</a>
+    <a href="#experience">Experience</a>
+    <button id="theme" type="button" aria-label="Toggle dark mode"><svg aria-hidden="true"><use href="#moon"/></svg></button>
+  </nav>
+</div></header>
+<main class="wrap">
+  <aside aria-label="Profile">
+    <img class="portrait" src="assets/wenxu-jia.jpg" width="369" height="369" alt="Wenxu Jia">
+    <div class="identity">
+      <h1>Wenxu Jia</h1>
+      <div class="roles">
+        <p><strong>Master’s Student</strong><br>Zhejiang University</p>
+        <p><strong>Research Intern</strong><br>Meituan</p>
+      </div>
+      <div class="contact">
+        <a href="mailto:jiawenxu@zju.edu.cn"><svg aria-hidden="true"><use href="#mail"/></svg>jiawenxu@zju.edu.cn</a>
+        <a href="https://scholar.google.com/citations?user=H1Pw2a0AAAAJ&amp;hl=en"><svg aria-hidden="true"><use href="#cap"/></svg>Google Scholar</a>
+        <a href="https://orcid.org/0009-0009-3787-4143"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 11v5m0-8v.1m4 .7v7.3h1.2a3.65 3.65 0 0 0 0-7.3Z"/></svg>ORCID</a>
+      </div>
+    </div>
+  </aside>
+  <div class="content">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I’m a master’s student at the School of Software Technology, <a href="https://www.zju.edu.cn/english/">Zhejiang University</a>. My advisor is Professor Tao Jin (金涛), and I work in the lab led by Professor Zhou Zhao (赵洲). I’m also a research intern at <a href="https://www.meituan.com/en-US/about-us">Meituan</a>.</p>
+      <p>I study how AI systems can follow and participate in conversations. My work on <strong>audiovisual understanding</strong> explores how models connect speech and other sounds to events on screen. In <strong>long-context modeling</strong>, I focus on processing long recordings efficiently and remembering who said what across sessions.</p>
+      <p>I’m now working on <strong>full-duplex dialogue models</strong> that listen while they speak. I’m particularly interested in how they use conversational context to tell a brief acknowledgment from an attempt to take the floor.</p>
+      <p>I’m actively seeking <strong>research collaborations and internship opportunities</strong>. Feel free to <a href="mailto:jiawenxu@zju.edu.cn">email me</a>.</p>
+    </section>
+    <section id="news" aria-labelledby="news-title">
+      <div class="heading"><h2 id="news-title"><span aria-hidden="true">🔥</span> News</h2></div>
+      <ul>
+        <li><time datetime="2026-12">Dec 2026</time><span>Our paper <a href="#memory">Beyond Dyadic Memory</a> has been accepted to <strong>ICLR&nbsp;2027</strong>!&nbsp;<span aria-hidden="true">🎉</span></span></li>
+        <li><time datetime="2026-12">Dec 2026</time><span>Our new preprint <a href="#gap">Mind the Gap</a> introduces OEABench for audiovisual reasoning.</span></li>
+        <li><time datetime="2026-11">Nov 2026</time><span><a href="#voxzip">VoxZip</a> appeared at <strong>ACM MM&nbsp;2026</strong>!&nbsp;<span aria-hidden="true">🎉</span> The <a href="https://github.com/MM-Speech/VoxZip">code</a> is available on GitHub.</span></li>
+        <li><time datetime="2026-10">Oct 2026</time><span>Our paper on audio reasoning, <a href="#opd">X³-OPD</a>, appeared at <strong>EMNLP&nbsp;2026</strong>!&nbsp;<span aria-hidden="true">🎉</span></span></li>
+      </ul>
+    </section>
+    <section id="publications">
+      <div class="heading"><h2>Publications</h2><small><sup>*</sup> Equal contribution</small></div>
+      <article id="memory" data-year="2026" data-key="jia2026beyond" data-arxiv="2609.32522">
+        <a class="figure" href="assets/memory.png" aria-label="Enlarge figure for VoxPolyMem · Speaker identification, interaction memory, and retrieval" aria-haspopup="dialog"><img src="assets/memory.png" width="1935" height="873" alt="VoxPolyMem · Speaker identification, interaction memory, and retrieval"></a>
+        <div>
+          <div class="venue">ICLR 2027</div>
+          <h3><a href="https://arxiv.org/abs/2609.32522">Beyond Dyadic Memory: Interaction-Aware Multimodal Memory with Adaptive Agentic Retrieval for Multi-Party Spoken Conversations</a></h3>
+          <p class="authors"><b>Wenxu Jia</b>, Xize Cheng, Zihan Zhang, Dongjie Fu, Linjun Li, Wenshi Chen, Yangyang Wu, Tao Jin</p>
+          <p>VoxPolyMem links voices to people across conversations so an agent can recall who spoke, whom they addressed, and what changed.</p>
+          <div class="links"><a href="https://arxiv.org/pdf/2609.32522">Paper</a><a href="https://voxpolymem.github.io/VoxPolyBench/">Project</a><a href="https://voxpolymem.github.io/VoxPolyBench/demo/">Demo</a><a href="https://voxpolymem.github.io/VoxPolyBench/datasets/">Dataset</a></div>
+        </div>
+      </article>
+      <article id="voxzip" data-year="2026" data-key="jia2026voxzip" data-pages="3667--3676" data-doi="10.1145/3767308.3835719" data-book="Proceedings of the 34th ACM International Conference on Multimedia">
+        <a class="figure" href="assets/voxzip.png" aria-label="Enlarge figure for VoxZip · Two stages of KV cache compression" aria-haspopup="dialog"><img src="assets/voxzip.png" width="1914" height="756" alt="VoxZip · Two stages of KV cache compression"></a>
+        <div>
+          <div class="venue">ACM MM 2026</div>
+          <h3><a href="https://doi.org/10.1145/3767308.3835719">VoxZip: Semantic-Anchored Temporal KV Cache Compression for Long-Context Audio Inference</a></h3>
+          <p class="authors"><b>Wenxu Jia<sup>*</sup></b>, Dongjie Fu<sup>*</sup>, Xize Cheng<sup>*</sup>, Fangming Feng<sup>*</sup>, Linjun Li, Wenshi Chen, Yingming Li, Zhou Zhao, Tao Jin</p>
+          <p>VoxZip uses transcript timestamps to compress the audio KV cache without retraining the model.</p>
+          <div class="links"><a href="https://arxiv.org/pdf/2608.08569">Paper</a><a href="https://github.com/MM-Speech/VoxZip">Code</a><a href="https://doi.org/10.1145/3767308.3835719">ACM DL</a></div>
+        </div>
+      </article>
+      <article id="opd" data-year="2026" data-key="fu-etal-2026-x3" data-pages="43674--43687" data-doi="10.18653/2026.emnlp-main.1917" data-book="Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing">
+        <a class="figure" href="assets/opd.png" aria-label="Enlarge figure for X³-OPD · Data construction and cross-modal distillation" aria-haspopup="dialog"><img src="assets/opd.png" width="1792" height="704" alt="X³-OPD · Data construction and cross-modal distillation"></a>
+        <div>
+          <div class="venue">EMNLP 2026</div>
+          <h3><a href="https://aclanthology.org/2026.emnlp-main.1917/">X³-OPD: Distilling Reasoning into Large Audio-Language Models via On-Policy Alignment</a></h3>
+          <p class="authors">Dongjie Fu<sup>*</sup>, Di Cao<sup>*</sup>, Zihan Zhang, <b>Wenxu Jia</b>, Yifu Chen, Shengpeng Ji, Yu Zhang, Xize Cheng, Tao Jin</p>
+          <p>A text model uses paired text to give feedback on each step of an audio model’s reasoning.</p>
+          <div class="links"><a href="https://aclanthology.org/2026.emnlp-main.1917.pdf">Paper</a><a href="https://aclanthology.org/2026.emnlp-main.1917/">ACL Anthology</a><a href="https://arxiv.org/abs/2607.21550">arXiv</a></div>
+        </div>
+      </article>
+    </section>
+    <section id="preprints">
+      <div class="heading"><h2>Preprints</h2><small><sup>*</sup> Equal contribution</small></div>
+      <article id="gap" data-year="2026" data-key="jia2026mind" data-arxiv="2612.19105">
+        <a class="figure" href="assets/gap.png" aria-label="Enlarge figure for OEABench · An example of cross-modal confusion" aria-haspopup="dialog"><img src="assets/gap.png" width="1726" height="891" alt="OEABench · An example of cross-modal confusion"></a>
+        <div>
+          <div class="venue">arXiv 2026</div>
+          <h3><a href="https://arxiv.org/abs/2612.19105">Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models</a></h3>
+          <p class="authors"><b>Wenxu Jia</b>, Zihan Zhang, Yongbo He, Yihang Zhang, Linjun Li, Wenshi Chen, Tao Jin</p>
+          <p>OEABench tests whether models can connect what they see with what they hear and pinpoints which cues lead them astray.</p>
+          <div class="links"><a href="https://arxiv.org/pdf/2612.19105">Paper</a><a href="https://arxiv.org/abs/2612.19105">arXiv</a></div>
+        </div>
+      </article>
+      <article id="infinity" data-year="2026" data-key="cheng2026voxinfinity" data-arxiv="2609.22452">
+        <a class="figure" href="assets/infinity.png" aria-label="Enlarge figure for Vox-Infinity · Accuracy by required context duration" aria-haspopup="dialog"><img src="assets/infinity.png" width="1761" height="807" alt="Vox-Infinity · Accuracy by required context duration"></a>
+        <div>
+          <div class="venue">arXiv 2026</div>
+          <h3><a href="https://arxiv.org/abs/2609.22452">Vox-Infinity: Benchmarking the Limits of Long-Context Spoken Language Models</a></h3>
+          <p class="authors">Xize Cheng<sup>*</sup>, <b>Wenxu Jia<sup>*</sup></b>, Chenyuhao Wen<sup>*</sup>, Dongjie Fu<sup>*</sup>, Zehan Wang, Xinyu Zhang, Tao Jin</p>
+          <p>We measure how well speech models recall details as the time between a spoken clue and the question grows.</p>
+          <div class="links"><a href="https://arxiv.org/pdf/2609.22452">Paper</a><a href="https://vox-infinity.github.io/">Project</a><a href="https://arxiv.org/abs/2609.22452">arXiv</a></div>
+        </div>
+      </article>
+    </section>
+    <section id="experience">
+      <div class="heading"><h2>Research Experience</h2></div>
+      <div class="role-heading"><h3>Research Intern · Meituan</h3><span>Current</span></div>
+      <p>My research spans efficient inference for long audio (<a href="#voxzip">VoxZip</a>) and memory for multi-party conversations (<a href="#memory">VoxPolyMem</a>).</p>
+    </section>
+  </div>
+</main>
+<footer class="wrap"><span>© 2026 Wenxu Jia</span><a href="#top">Back to top <svg aria-hidden="true"><use href="#up"/></svg></a></footer>
+<dialog aria-labelledby="cite-title">
+  <div class="heading"><h2 id="cite-title">BibTeX</h2><button id="close" aria-label="Close">×</button></div>
+  <pre tabindex="0"></pre>
+  <button id="copy" aria-live="polite">Copy citation</button>
+</dialog>
+<dialog id="viewer" aria-labelledby="figure-title">
+  <div class="heading"><h2 id="figure-title"></h2><button aria-label="Close figure" autofocus>×</button></div>
+  <div class="canvas"><button aria-label="Zoom figure" aria-pressed="false"><img alt=""></button></div>
+</dialog>
+</body>
+</html>
